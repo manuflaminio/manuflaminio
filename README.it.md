@@ -33,6 +33,6 @@ Uso Wazuh su una macchina virtuale Ubuntu in VirtualBox, con un agent Linux. Le 
 
 ## Formazione
 
-Il mio percorso di studio comprende EHE, PEKIT Security e CompTIA Security+. BTL1 e CySA+ sono obiettivi futuri. Le certificazioni elencate sono traguardi di studio.
+Il mio percorso di studio comprende EHE, PEKIT Security e CompTIA Security+. BTL1 è un’area di interesse per il futuro. Le certificazioni elencate sono traguardi di studio.
 
 [Discussioni pubbliche sui laboratori](https://github.com/manuflaminio/manuflaminio/issues)
