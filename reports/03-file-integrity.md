@@ -1,5 +1,7 @@
 # SOC 03 · Three file changes during one maintenance window
 
+[Leggi in italiano](03-file-integrity.it.md) · [Portfolio](../README.md)
+
 **Simulated exercise** · Wazuh file integrity monitoring (FIM) · All times UTC on one fictional day
 
 A deployment is in progress. The queue contains three alerts for the same path. Which can be closed against the change ticket?
