@@ -47,5 +47,3 @@ My current study plan and future interests are listed below. All certifications 
 ![Last commit](https://img.shields.io/github/last-commit/manuflaminio/manuflaminio?style=flat-square&color=146CA4) ![Commits per month](https://img.shields.io/github/commit-activity/m/manuflaminio/manuflaminio?style=flat-square&color=116962)
 
 [Repository activity](https://github.com/manuflaminio/manuflaminio/pulse) · [Commit history](https://github.com/manuflaminio/manuflaminio/commits/main/)
-
-[Ask a public question about a lab](https://github.com/manuflaminio/manuflaminio/issues/new). Please leave out private details and raw logs.
