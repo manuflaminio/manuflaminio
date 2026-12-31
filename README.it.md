@@ -29,6 +29,6 @@ I dati sono fittizi. Le schede tecniche sono in inglese.
 
 ## Formazione
 
-Il mio percorso di studio comprende EHE, PEKIT Security, CompTIA Security+ e Cisco CCNA. BTL1 e CySA+ sono obiettivi futuri. Le certificazioni elencate sono traguardi di studio.
+Il mio percorso di studio comprende EHE, PEKIT Security e CompTIA Security+. BTL1 e CySA+ sono obiettivi futuri. Le certificazioni elencate sono traguardi di studio.
 
 [Discussioni pubbliche sui laboratori](https://github.com/manuflaminio/manuflaminio/issues)
