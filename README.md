@@ -1,31 +1,26 @@
-<h1>Hi, I'm Emanuele! <br/><a href="https://linkedin.com">Cyber Security Specialist</a></h1>
+# Hi, I'm Emanuele
 
-<h2>👨‍💻 Cybersecurity & Hands-on Labs:</h2>
+I'm studying cybersecurity at Istituto Elvetico and looking for a **SOC Analyst internship**. I use my home lab to practice investigating alerts, reading logs and explaining what the evidence supports.
 
-* <b>Network Security & Traffic Analysis</b>
+## Blue Team home lab
 
-  * [Network Protocol Analysis & Packet Sniffing (Wireshark/Nmap)](https://github.com)
-* <b>Linux for Cybersecurity</b>
+I run **Wazuh on Ubuntu in VirtualBox** with a Linux endpoint connected through a Wazuh agent. I use DQL to filter events and review the activity around an alert.
 
-  * [Linux Command Line (CLI) Administration & Hardening](https://github.com)
-* <b>Vulnerability Management</b>
+| Area | What I practice |
+| --- | --- |
+| Alert triage | Identify the affected host, check the alert rule and build a timeline from related events. |
+| Windows security logs | Compare failed sign-ins (4625) with successful sign-ins (4624) by account, source and logon type. |
+| Network analysis | Follow DNS queries and TCP handshakes in Wireshark to troubleshoot connectivity. |
+| Linux administration | Inspect file permissions, network interfaces and routing tables from the command line. |
 
-  * [Vulnerability Assessment and Risk Mitigation Frameworks](https://github.com)
-* <b>Web Application Security</b>
+## A question I investigate
 
-  * [Web App Vulnerability Identification & OWASP Top 10 Practice](https://github.com)
+**Does a successful sign-in after several failures mean an account was compromised?**
 
-<h2>🛡️ Core Skills & Knowledge (Istituto Elvetico Curriculum)</h2>
+I start by checking whether the events involve the same account, host and source address. Then I compare logon types and look for unusual activity after the successful sign-in. I document what I can confirm, possible explanations and what I would check next.
 
-* <b>Information Security:</b> Corporate Risk Mitigation & Cyber Security Management.
-* <b>Technical Infrastructure:</b> Linux CLI, Network Protocols Analysis & Core Security Tools.
-* <b>Defensive Operations:</b> Threat Assessment, Vulnerability Auditing & Security Controls.
+## Current studies
 
-<h2>🤳 Connect with me:</h2>
-
-<a href="https://linkedin.com" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg"
-       width="40"
-       height="40"
-       alt="LinkedIn">
-</a>
+- **Security operations** — alert triage, incident reporting and security fundamentals
+- **Networking** — TCP/IP, DNS, DHCP and routing
+- **Web security** — OWASP Top 10 exercises in local training environments
