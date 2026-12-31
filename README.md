@@ -1,23 +1,18 @@
-# Hi, I'm Emanuele
+![Emanuele — Blue Team home lab. Linux agent to Wazuh to DQL search.](https://raw.githubusercontent.com/manuflaminio/manuflaminio/main/assets/lab.svg)
+
+![Wazuh](https://img.shields.io/badge/Wazuh-146CA4?style=flat-square&logo=wazuh&logoColor=white) ![Ubuntu](https://img.shields.io/badge/Ubuntu-B73E13?style=flat-square&logo=ubuntu&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-17283D?style=flat-square&logo=linux&logoColor=white) ![Wireshark](https://img.shields.io/badge/Wireshark-145B86?style=flat-square&logo=wireshark&logoColor=white) ![VirtualBox](https://img.shields.io/badge/VirtualBox-26526B?style=flat-square&logo=virtualbox&logoColor=white)
 
 I'm studying cybersecurity at Istituto Elvetico and looking for a **SOC Analyst internship**. I use my home lab to practice investigating alerts, reading logs and explaining what the evidence supports.
 
-## Blue Team home lab
+## Explore the labs
 
-I run **Wazuh on Ubuntu in VirtualBox** with a Linux endpoint connected through a Wazuh agent. I use DQL to filter events and review the activity around an alert.
+I run **Wazuh on Ubuntu in VirtualBox** with a Linux endpoint connected through a Wazuh agent. I use DQL to filter events and review activity around an alert.
 
-| Area | What I practice |
-| --- | --- |
-| Alert triage | Identify the affected host, check the alert rule and build a timeline from related events. |
-| Windows security logs | Compare failed sign-ins (4625) with successful sign-ins (4624) by account, source and logon type. |
-| Network analysis | Follow DNS queries and TCP handshakes in Wireshark to troubleshoot connectivity. |
-| Linux administration | Inspect file permissions, network interfaces and routing tables from the command line. |
-
-## A question I investigate
-
-**Does a successful sign-in after several failures mean an account was compromised?**
-
-I start by checking whether the events involve the same account, host and source address. Then I compare logon types and look for unusual activity after the successful sign-in. I document what I can confirm, possible explanations and what I would check next.
+| Lab | Investigation question | Format |
+| --- | --- | --- |
+| [Wazuh · Alert triage](https://github.com/manuflaminio/manuflaminio/tree/main/labs/wazuh) | What happened on the endpoint before and after the alert? | Walkthrough |
+| [Windows · Events 4624 and 4625](https://github.com/manuflaminio/manuflaminio/tree/main/labs/windows) | Did the same host fail twice and then sign in? | Simulated case |
+| [Wireshark · DNS and TCP](https://github.com/manuflaminio/manuflaminio/tree/main/labs/wireshark) | Can I trace a DNS answer to a completed TCP handshake? | Capture exercise |
 
 ## Current studies
 
