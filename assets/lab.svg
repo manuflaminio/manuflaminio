@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="230" viewBox="0 0 1080 230">
+<title>Emanuele | Blue Team home lab</title>
+<defs><linearGradient id="bg"><stop stop-color="#081427"/><stop offset="1" stop-color="#10334a"/></linearGradient><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#87eaff" opacity=".18"/></pattern></defs>
+<rect width="1080" height="230" rx="18" fill="url(#bg)"/><rect x="440" width="640" height="230" fill="url(#grid)"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#f3faff">
+<text x="46" y="56" fill="#61ead8" font-family="monospace" font-size="18" letter-spacing="3">BLUE TEAM / HOME LAB</text>
+<text x="42" y="132" font-weight="bold" font-size="68">Emanuele</text>
+<text x="46" y="181" font-size="23" fill="#bed6eb">Security operations student</text>
+<path d="M578 96h92l-8 -7m8 7l-8 7 M788 96h92l-8 -7m8 7l-8 7" fill="none" stroke="#61ead8" stroke-width="3"/>
+<g transform="translate(530 96)"><circle r="39" fill="#0b2038" stroke="#61ead8" stroke-width="2"/><path d="M-17 -12h34v24h-34z M-10 -6l6 6 -6 6 M1 6h9" stroke="#61ead8" stroke-width="3" stroke-linejoin="round" fill="none"/><text y="83" text-anchor="middle" font-size="22">Linux agent</text></g><g transform="translate(740 96)"><circle r="39" fill="#0b2038" stroke="#61ead8" stroke-width="2"/><path d="M0 -18l16 6v10Q16 10 0 19Q-16 10 -16 -2v-10z M-8 0l6 6 10 -12" stroke="#61ead8" stroke-width="3" stroke-linejoin="round" fill="none"/><text y="83" text-anchor="middle" font-size="22">Wazuh</text></g><g transform="translate(950 96)"><circle r="39" fill="#0b2038" stroke="#61ead8" stroke-width="2"/><path d="M8 8l11 11 M11 -3a14 14 0 1 1 -28 0a14 14 0 1 1 28 0" stroke="#61ead8" stroke-width="3" stroke-linejoin="round" fill="none"/><text y="83" text-anchor="middle" font-size="22">DQL search</text></g></g></svg>
