@@ -1,0 +1,8 @@
+event_id,time_utc,host,source,event,object,version,change_id
+E01,09:55:00,web-01,baseline,verified,/srv/www/index.html,v17,-
+E02,10:02:10,web-01,deployment,completed,/srv/www/index.html,v18,CHG-42
+E03,10:02:13,web-01,Wazuh-FIM,modified,/srv/www/index.html,v18,-
+E04,10:03:00,web-02,Wazuh-FIM,modified,/srv/www/index.html,v18,-
+E05,10:04:30,web-01,Wazuh-FIM,modified,/srv/www/index.html,v19,-
+E06,10:06:00,web-01,verification,observed,/srv/www/index.html,v19,-
+E07,10:06:10,web-02,verification,observed,/srv/www/index.html,v18,-
