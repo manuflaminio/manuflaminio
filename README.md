@@ -1,25 +1,25 @@
 ![Emanuele — Blue Team home lab. Linux agent to Wazuh to DQL search.](https://raw.githubusercontent.com/manuflaminio/manuflaminio/main/assets/lab.svg)
 
-![Wazuh](https://img.shields.io/badge/Wazuh-146CA4?style=flat-square&logo=wazuh&logoColor=white) ![Ubuntu](https://img.shields.io/badge/Ubuntu-B73E13?style=flat-square&logo=ubuntu&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-17283D?style=flat-square&logo=linux&logoColor=white) ![Wireshark](https://img.shields.io/badge/Wireshark-145B86?style=flat-square&logo=wireshark&logoColor=white) ![VirtualBox](https://img.shields.io/badge/VirtualBox-26526B?style=flat-square&logo=virtualbox&logoColor=white)
-
 **[Italiano 🇮🇹](https://github.com/manuflaminio/manuflaminio/blob/main/README.it.md)** · [Investigations](#investigations) · [Home lab](#home-lab) · [Training](#training) · [Activity](#activity)
 
-I'm Emanuele, a cybersecurity student at Istituto Elvetico looking for a **SOC Analyst internship in Naples or remote**. In my home lab I use Wazuh and Wireshark to investigate alerts and document what still needs verification.
+# Emanuele · Aspiring SOC Analyst
+
+I'm looking for a **SOC Analyst internship in Naples or remote** while studying cybersecurity at Istituto Elvetico. In my home lab I use Wazuh and Wireshark to investigate alerts and document what still needs verification.
 
 ## Investigations
 
-### Which file changes belong to the approved deployment?
+### Three file alerts during a deployment. Which one can be closed?
 
-Three Wazuh alerts arrive during a maintenance window. The ticket covers one server and one release. Compare seven events against the ticket, then open the decision table to check your reasoning.
+**Only one alert matches the change ticket.** The approved server received an unexpected file version. A second server received the expected version without being listed on the ticket.
 
-**[Review the events ↗](https://github.com/manuflaminio/manuflaminio/blob/main/reports/03-events.csv)** · **[Open the case and solution ↗](https://github.com/manuflaminio/manuflaminio/blob/main/reports/03-file-integrity.md)**
+[Read the triage decision and shift handoff](https://github.com/manuflaminio/manuflaminio/blob/main/reports/03-file-integrity.md) · [Inspect the seven events](https://github.com/manuflaminio/manuflaminio/blob/main/reports/03-events.csv)
 
 All three investigations use simulated evidence.
 
 | More cases | Key decision |
 | --- | --- |
 | [Windows sign-ins](https://github.com/manuflaminio/manuflaminio/blob/main/reports/01-windows.md) | Check device ownership before linking failed logons to a successful one. |
-| [Payroll phishing](https://github.com/manuflaminio/manuflaminio/blob/main/reports/02-phishing.md) | Decide what to investigate when a proxy search returns no clicks. |
+| [Payroll phishing](https://github.com/manuflaminio/manuflaminio/blob/main/reports/02-phishing.md) | Decide what to investigate when the proxy logs show no requests to the reported domain. |
 
 ## Home lab
 
