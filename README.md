@@ -2,22 +2,28 @@
 
 ![Wazuh](https://img.shields.io/badge/Wazuh-146CA4?style=flat-square&logo=wazuh&logoColor=white) ![Ubuntu](https://img.shields.io/badge/Ubuntu-B73E13?style=flat-square&logo=ubuntu&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-17283D?style=flat-square&logo=linux&logoColor=white) ![Wireshark](https://img.shields.io/badge/Wireshark-145B86?style=flat-square&logo=wireshark&logoColor=white) ![VirtualBox](https://img.shields.io/badge/VirtualBox-26526B?style=flat-square&logo=virtualbox&logoColor=white)
 
-I'm studying cybersecurity at Istituto Elvetico and looking for a **SOC Analyst internship**. I use my home lab to practice investigating alerts, reading logs and explaining what the evidence supports.
+**[Italiano 🇮🇹](https://github.com/manuflaminio/manuflaminio/blob/main/README.it.md)** · [Investigations](#investigations) · [Home lab](#home-lab) · [Training](#training) · [Activity](#activity)
 
-[Investigation reports](#soc-investigation-reports) · [Home lab](#blue-team-home-lab) · [Training](#training-and-certification-goals) · [Activity and contact](#activity-and-contact)
+I'm Emanuele, a cybersecurity student at Istituto Elvetico looking for a **SOC Analyst internship in Naples or remote**. In my home lab I use Wazuh and Wireshark to investigate alerts and document what still needs verification.
 
-## SOC investigation reports
+## Investigations
 
-Both cases use fictional evidence. Each report separates observations from hypotheses and explains when to escalate.
+### Which file changes belong to the approved deployment?
 
-| Case | Triage decision |
+Three Wazuh alerts arrive during a maintenance window. The ticket covers one server and one release. Compare seven events against the ticket, then open the decision table to check your reasoning.
+
+**[Review the events ↗](https://github.com/manuflaminio/manuflaminio/blob/main/reports/03-events.csv)** · **[Open the case and solution ↗](https://github.com/manuflaminio/manuflaminio/blob/main/reports/03-file-integrity.md)**
+
+All three investigations use simulated evidence.
+
+| More cases | Key decision |
 | --- | --- |
-| [01 · Windows sign-ins](https://github.com/manuflaminio/manuflaminio/blob/main/reports/01-windows.md) | Verify device ownership before linking two failures to a successful sign-in from another address. |
-| [02 · Payroll phishing](https://github.com/manuflaminio/manuflaminio/blob/main/reports/02-phishing.md) | Investigate a suspicious link and check for interaction beyond the managed laptop. |
+| [Windows sign-ins](https://github.com/manuflaminio/manuflaminio/blob/main/reports/01-windows.md) | Check device ownership before linking failed logons to a successful one. |
+| [Payroll phishing](https://github.com/manuflaminio/manuflaminio/blob/main/reports/02-phishing.md) | Decide what to investigate when a proxy search returns no clicks. |
 
-## Blue Team home lab
+## Home lab
 
-I run **Wazuh on Ubuntu in VirtualBox** with a Linux endpoint connected through a Wazuh agent. I use DQL to filter events and review activity around an alert.
+Wazuh runs on Ubuntu in VirtualBox and receives events from a Linux agent.
 
 | Lab | Investigation question | Format |
 | --- | --- | --- |
@@ -27,7 +33,7 @@ I run **Wazuh on Ubuntu in VirtualBox** with a Linux endpoint connected through 
 | [Linux · System hardening](https://github.com/manuflaminio/manuflaminio/blob/main/labs/hardening/README.md) | Which services need to accept remote connections? | Review checklist |
 | [Digital forensics · Evidence integrity](https://github.com/manuflaminio/manuflaminio/blob/main/labs/forensics/README.md) | How can I verify that a log export stayed unchanged? | SHA-256 exercise |
 
-## Training and certification goals
+## Training
 
 My current study plan and future interests are listed below. All certifications are goals.
 
@@ -37,10 +43,10 @@ My current study plan and future interests are listed below. All certifications 
 | Network security, routing and switching | Cisco CCNA |
 | Future areas of interest | Blue Team Level 1 · CompTIA CySA+ |
 
-## Activity and contact
+## Activity
 
 ![Last commit](https://img.shields.io/github/last-commit/manuflaminio/manuflaminio?style=flat-square&color=146CA4) ![Commits per month](https://img.shields.io/github/commit-activity/m/manuflaminio/manuflaminio?style=flat-square&color=116962)
 
-[Repository activity](https://github.com/manuflaminio/manuflaminio/pulse) · [Commit history](https://github.com/manuflaminio/manuflaminio/commits/main/) · [Contribution graph](https://github.com/manuflaminio)
+[Repository activity](https://github.com/manuflaminio/manuflaminio/pulse) · [Commit history](https://github.com/manuflaminio/manuflaminio/commits/main/)
 
-I'm open to **SOC internships in Naples or remote**. For public questions about the labs, [open a GitHub issue](https://github.com/manuflaminio/manuflaminio/issues/new). Please leave out private details and raw logs.
+[Ask a public question about a lab](https://github.com/manuflaminio/manuflaminio/issues/new). Please leave out private details and raw logs.
