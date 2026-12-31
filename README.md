@@ -40,7 +40,6 @@ My current study plan and future interests are listed below. All certifications 
 | Focus | Study path |
 | --- | --- |
 | Security fundamentals and risk | EC-Council EHE · PEKIT Security · CompTIA Security+ |
-| Network security, routing and switching | Cisco CCNA |
 | Future areas of interest | Blue Team Level 1 · CompTIA CySA+ |
 
 ## Activity
