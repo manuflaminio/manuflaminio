@@ -1,23 +1,27 @@
-# Emanuele · Portfolio Blue Team
+![Emanuele · Laboratorio Blue Team](assets/lab.svg)
 
-[English profile](README.md) · [Attività su GitHub](https://github.com/manuflaminio/manuflaminio/pulse)
+[English profile](README.md) · [Indagini](#indagini-simulate) · [Laboratori](#esercitazioni-pratiche) · [Formazione](#formazione)
 
-Studio cybersecurity presso l’Istituto Elvetico e cerco un **tirocinio come SOC Analyst a Napoli o da remoto**. Nel mio laboratorio uso Wazuh su Ubuntu in VirtualBox, con un agent Linux. Uso DQL per ricostruire gli eventi che precedono e seguono un alert.
+# Emanuele · Aspirante SOC Analyst
 
-## Come valuto un alert
-
-Durante un aggiornamento autorizzato arrivano tre avvisi di modifica sullo stesso percorso. Per capire quali richiedono un’indagine, confronto ogni evento con la finestra di manutenzione, il server autorizzato e la versione prevista.
-
-[Esamina i sette eventi](reports/03-events.csv) · [Apri il caso e il ragionamento](reports/03-file-integrity.md)
+Cerco un **tirocinio come SOC Analyst a Napoli o da remoto**. Studio cybersecurity presso l’Istituto Elvetico. Nel mio laboratorio uso Wazuh per ricostruire gli eventi attorno a un alert e Wireshark per esaminare il traffico di rete.
 
 ## Indagini simulate
 
-I dati sono fittizi. Le schede tecniche sono in inglese.
+### Tre alert durante un aggiornamento. Quale chiudere?
+
+**Solo uno dei tre alert corrisponde al ticket.** Sul server autorizzato compare una versione inattesa del file. Su un secondo server compare la versione corretta, ma manca l’autorizzazione per quel server.
+
+[Leggi la decisione di triage e il passaggio di consegne](reports/03-file-integrity.it.md) · [Esamina i sette eventi](reports/03-events.csv)
+
+Gli altri due casi simulati sono disponibili in inglese.
 
 - [Accessi Windows](reports/01-windows.md) — Due tentativi falliti e un accesso riuscito provengono dallo stesso dispositivo?
-- [Phishing](reports/02-phishing.md) — Quali verifiche restano da fare quando il proxy non registra clic sul link sospetto?
+- [Phishing](reports/02-phishing.md) — Quali verifiche restano da fare quando nei log del proxy non compare il dominio sospetto?
 
 ## Esercitazioni pratiche
+
+Uso Wazuh su una macchina virtuale Ubuntu in VirtualBox, con un agent Linux. Le guide sono in inglese.
 
 | Area | Obiettivo |
 | --- | --- |
